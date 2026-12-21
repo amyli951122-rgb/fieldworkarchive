@@ -27,13 +27,11 @@ permalink: /weeks/week-09/
 * 場域是否反過來改變了工具？ 或許在體驗完後才對繭改觀或有新的詮釋和看法
 
 ## PROTOTYPE｜原型
-
-
-
+簡報▶️ https://canva.link/rk7xe0yr4mz2x7r
 
 ## FIELD TEST｜一次具體測試
 
-選擇測試過程中的一個具體事件。
+我去採集每個被收集者的繭
 
 ## ILLUMINATES / OBSCURES｜照亮與遮蔽
 
