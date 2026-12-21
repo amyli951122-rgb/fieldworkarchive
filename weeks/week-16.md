@@ -43,7 +43,7 @@ permalink: /weeks/week-16/
 
 建議包含：
 
-1. 作品全景：![網頁]({{ '/assets/images/w15_record1 |relative_url }})
+1. 作品全景：![網頁]({{ '/assets/images/w15_record1.png |relative_url }})
 2. 關鍵細節
 3. 作品與身體／場域的關係
 4. 實際運作或觀眾經驗
