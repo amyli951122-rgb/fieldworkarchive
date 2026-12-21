@@ -13,6 +13,8 @@ permalink: /weeks/week-07/
 
 田野調查搜集的一些資料
 
+ ![繭相學]({{ '/assets/images/W7-record1.png |relative_url }})
+
 ## FRICTION｜摩擦
 
 描述一個沒有如預期發生的瞬間。
